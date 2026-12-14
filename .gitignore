@@ -1,0 +1,10 @@
+build/
+.Xil/
+*.jou
+*.log
+*.str
+*.bit
+*.backup.*
+*.zip
+*.pb
+vivado_featurestore.json
